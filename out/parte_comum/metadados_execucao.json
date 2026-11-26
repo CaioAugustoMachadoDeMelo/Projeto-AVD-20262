@@ -1,0 +1,42 @@
+{
+  "dataset": "Wine Quality RED",
+  "fonte": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+  "arquivo": "data/parte_comum/winequality-red.csv",
+  "sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+  "linhas": 1599,
+  "colunas": 12,
+  "classe": "quality",
+  "classes_observadas": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "atributos": [
+    "fixed acidity",
+    "volatile acidity",
+    "citric acid",
+    "residual sugar",
+    "chlorides",
+    "free sulfur dioxide",
+    "total sulfur dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "pares_cobertos": 66,
+  "criterio_outliers": "IQR, multiplicador 1.5, 11 atributos, quality excluida",
+  "linhas_sinalizadas_iqr": 405,
+  "registros_removidos": 0,
+  "valores_imputados": 0,
+  "versoes": {
+    "python": "3.13.6",
+    "pandas": "3.1.1",
+    "numpy": "2.4.6",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  }
+}

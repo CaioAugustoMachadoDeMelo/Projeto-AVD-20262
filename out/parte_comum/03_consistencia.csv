@@ -1,0 +1,8 @@
+checagem,linhas_sinalizadas,percentual
+linha_com_ausente,0,0.0
+linha_com_infinito,0,0.0
+atributo_negativo,0,0.0
+densidade_nao_positiva,0,0.0
+enxofre_livre_maior_que_total,0,0.0
+quality_fora_de_0_a_10,0,0.0
+quality_nao_inteiro,0,0.0

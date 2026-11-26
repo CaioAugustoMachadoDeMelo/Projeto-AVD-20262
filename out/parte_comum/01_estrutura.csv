@@ -1,0 +1,13 @@
+variavel,descricao,papel,natureza,tipo_python,valores_distintos,ausentes,ausentes_pct,infinitos
+fixed acidity,Acidez fixa,atributo,quantitativa contínua,float64,96,0,0.0,0
+volatile acidity,Acidez volátil,atributo,quantitativa contínua,float64,143,0,0.0,0
+citric acid,Ácido cítrico,atributo,quantitativa contínua,float64,80,0,0.0,0
+residual sugar,Açúcar residual,atributo,quantitativa contínua,float64,91,0,0.0,0
+chlorides,Cloretos,atributo,quantitativa contínua,float64,153,0,0.0,0
+free sulfur dioxide,Dióxido de enxofre livre,atributo,quantitativa contínua,float64,60,0,0.0,0
+total sulfur dioxide,Dióxido de enxofre total,atributo,quantitativa contínua,float64,144,0,0.0,0
+density,Densidade,atributo,quantitativa contínua,float64,436,0,0.0,0
+pH,pH,atributo,quantitativa contínua,float64,89,0,0.0,0
+sulphates,Sulfatos,atributo,quantitativa contínua,float64,96,0,0.0,0
+alcohol,Álcool,atributo,quantitativa contínua,float64,65,0,0.0,0
+quality,Nota sensorial de qualidade,classe,qualitativa ordinal,int64,6,0,0.0,0
