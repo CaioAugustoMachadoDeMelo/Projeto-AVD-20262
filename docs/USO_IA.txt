@@ -17,5 +17,3 @@ Registro no código: apoio na construção do dashboard Streamlit.
 
 ChatGPT — revisão final
 Apoio à conferência de requisitos, correção de documentação, formatação da matriz e extração das imagens já existentes no notebook.
-
-Não foi possível confirmar nesta revisão a extensão de outros usos de IA pelos integrantes ou na produção do relatório.
