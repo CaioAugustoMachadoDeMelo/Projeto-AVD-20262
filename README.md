@@ -41,3 +41,80 @@ Este notebook implementa somente o EDA comum. A padronização para agrupamento,
 ## Parte específica
 
 O notebook existente está em [`src/parte_especifica/eda.ipynb`](src/parte_especifica/eda.ipynb), com os arquivos de dados em `data/parte_especifica/`.
+
+## Estrutura completa
+
+```text
+projeto-avd/
+├─ README.md
+├─ requirements.txt
+├─ docs/
+│  ├─ DECLARACAO_IA.pdf
+│  └─ MATRIZ_CONTRIBUICAO.md
+├─ data/
+│  ├─ parte_comum/
+│  └─ parte_especifica/
+├─ out/
+│  ├─ parte_comum/
+│  └─ parte_especifica/
+├─ notebooks/parte_comum/eda.ipynb
+├─ src/
+│  ├─ parte_comum/kmeans_metricas.py
+│  ├─ parte_especifica/dashboard.py
+│  └─ parte_especifica/eda.ipynb
+└─ relatorio.pdf
+```
+
+## Instalação
+
+Exige Python 3.11 ou superior.
+
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+python -m pip install -r requirements.txt
+```
+
+## Execução
+
+### EDA comum
+
+```bash
+python -m notebook notebooks/parte_comum/eda.ipynb
+```
+
+### K-Means e métricas comuns
+
+```bash
+python src/parte_comum/kmeans_metricas.py
+```
+
+Os resultados incluem:
+
+- `out/parte_comum/cotovelo_kmeans.csv` e `.png`
+- `out/parte_comum/clusters_livre.png`
+- `out/parte_comum/clusters_fixo.png`
+- `out/parte_comum/matriz_confusao_livre.csv/.png`
+- `out/parte_comum/matriz_confusao_fixo.csv/.png`
+- `out/parte_comum/metricas_livre.csv`
+- `out/parte_comum/metricas_fixo.csv`
+
+### Dashboard
+
+```bash
+streamlit run src/parte_especifica/dashboard.py
+```
+
+O dashboard reúne filtros dinâmicos, KPIs, quatro visualizações exploratórias,
+duas visualizações explanatórias e uma aba dedicada aos resultados da Parte Comum.
+
+### Relatório
+
+```bash
+python src/gerar_relatorio.py
+python src/gerar_declaracao.py
+python src/gerar_historico_alteracoes.py
+```
+
+O documento [ALTERACOES_REALIZADAS.pdf](docs/ALTERACOES_REALIZADAS.pdf) resume
+as mudanças em relação ao estado inicial observado do projeto.
