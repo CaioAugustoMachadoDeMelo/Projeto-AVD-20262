@@ -1,7 +1,5 @@
-# Saidas da Parte Especifica
+# Saídas da Parte Específica
 
-O dashboard gera as visualizacoes diretamente a partir do CSV tratado.
+Imagens extraídas dos resultados de execução armazenados em `src/parte_especifica/eda.ipynb`, sem alterar os gráficos ou recalcular resultados.
 
-- Dados utilizados: `data/parte_especifica/BankChurners_tratado.csv`
-- Codigo: `src/parte_especifica/dashboard.py`
-- EDA: `src/parte_especifica/eda.ipynb`
+O dashboard gera visualizações diretamente a partir do CSV tratado: `data/parte_especifica/BankChurners_tratado.csv`.

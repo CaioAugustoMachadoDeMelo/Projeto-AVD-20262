@@ -31,10 +31,11 @@ def load_data():
 
 df = load_data()
 
-st.title("Comportamento e evasao de clientes")
+st.title("Perfil e comportamento dos clientes")
+
 st.caption(
-    "Público-alvo: gestores de relacionamento e analistas de dados | "
-    "Pergunta: quais características se associam à evasao?"
+    "Pergunta de pesquisa: existe relação entre idade, renda, "
+    "estado civil e categoria do cartão de crédito?"
 )
 
 with st.sidebar:
@@ -77,6 +78,16 @@ with tab_specific:
     col2.metric("Taxa de evasao", f"{churn:.1%}")
     col3.metric("Transacoes/media", f"{filtered['Total_Trans_Ct'].mean():.1f}")
     col4.metric("Renda desconhecida", f"{(filtered['Income_Category']=='Unknown').mean():.1%}")
+
+    # [IA] ChatGPT - Apoio na integracao dos graficos do EDA
+    st.subheader("Resultados da pergunta de pesquisa")
+
+    pasta = ROOT / "out" / "parte_especifica"
+
+    st.caption("Resultados do EDA sobre a base completa, sem os filtros do dashboard.")
+
+    st.image(str(pasta / "associacoes_cramer.png"))
+    st.image(str(pasta / "transacoes_por_categoria.png"))
 
     st.subheader("Exploracao")
     c1, c2 = st.columns(2)
@@ -144,7 +155,7 @@ with tab_specific:
             "escolha: dispersao permite observar combinacoes multivariadas."
         )
 
-    st.subheader("Insights explanatorios")
+    st.subheader("Análise complementar de evasão")
     e1, e2 = st.columns(2)
     with e1:
         usage = (
@@ -160,7 +171,7 @@ with tab_specific:
             usage, x="Total_Trans_Ct", y="Total_Trans_Amt",
             size="Avg_Utilization_Ratio", color="Faixa",
             text="Faixa",
-            title="Pergunta principal: evasao esta associada ao menor uso?",
+            title="Evasão está associada ao menor uso?",
             labels={"Total_Trans_Ct": "Mediana de transacoes",
                     "Total_Trans_Amt": "Mediana do valor"},
         )

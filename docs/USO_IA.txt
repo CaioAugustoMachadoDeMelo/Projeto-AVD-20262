@@ -1,0 +1,21 @@
+REGISTRO COMPLEMENTAR DE USO DE INTELIGÊNCIA ARTIFICIAL
+Projeto Final AVD 2026.2
+
+Este registro complementa o PDF de declaração existente, sem alterar suas assinaturas. Baseia-se nos comentários [IA] dos arquivos e no histórico de auxílio à parte específica. Não constitui confirmação individual dos demais integrantes nem substitui a declaração assinada.
+
+ChatGPT — notebooks/parte_comum/eda.ipynb
+Registros no código: apoio com dicionário de variáveis, auditoria estrutural, consistência, repetições, histogramas, barras, identificação de registros sinalizados, contagem por classe e exportação.
+
+ChatGPT — src/parte_especifica/eda.ipynb
+Auxílio com conceitos, importações, organização, contagens, tratamento de valores Unknown, estatísticas, tabelas, correlações, V de Cramér, IQR, implementação de gráficos, exportação e validação do CSV. Houve também sugestões de escolha e interpretação de visualizações, organização da narrativa e redação/revisão de notas e conclusões a partir de discussões com o integrante. Estes usos devem ser considerados à luz das restrições do enunciado; o registro não afirma conformidade integral.
+
+Copilot SDK — src/parte_comum/kmeans_metricas.py
+Registro no código: apoio na implementação das passadas de K-Means e exportação dos resultados.
+
+Copilot SDK — src/parte_especifica/dashboard.py
+Registro no código: apoio na construção do dashboard Streamlit.
+
+ChatGPT — revisão final
+Apoio à conferência de requisitos, correção de documentação, formatação da matriz e extração das imagens já existentes no notebook.
+
+Não foi possível confirmar nesta revisão a extensão de outros usos de IA pelos integrantes ou na produção do relatório.

@@ -50,7 +50,8 @@ projeto-avd/
 ├─ requirements.txt
 ├─ docs/
 │  ├─ DECLARACAO_IA.pdf
-│  └─ MATRIZ_CONTRIBUICAO.md
+│  ├─ MATRIZ_CONTRIBUICAO.md
+│  └─ USO_IA.txt
 ├─ data/
 │  ├─ parte_comum/
 │  └─ parte_especifica/
@@ -108,13 +109,20 @@ streamlit run src/parte_especifica/dashboard.py
 O dashboard reúne filtros dinâmicos, KPIs, quatro visualizações exploratórias,
 duas visualizações explanatórias e uma aba dedicada aos resultados da Parte Comum.
 
-### Relatório
+### EDA específico
+
+Abra `src/parte_especifica/eda.ipynb` no VS Code com a extensão Jupyter e selecione o ambiente `.venv`, ou execute:
 
 ```bash
-python src/gerar_relatorio.py
-python src/gerar_declaracao.py
-python src/gerar_historico_alteracoes.py
+python -m pip install notebook
+python -m notebook src/parte_especifica/eda.ipynb
 ```
 
-O documento [ALTERACOES_REALIZADAS.pdf](docs/ALTERACOES_REALIZADAS.pdf) resume
-as mudanças em relação ao estado inicial observado do projeto.
+Execute todas as células em ordem. O CSV tratado fica em `data/parte_especifica/`. As imagens exportadas do notebook ficam em `out/parte_especifica/`.
+
+### Documentação
+
+- [Relatório técnico](relatorio.pdf).
+- [Declaração de uso de IA](docs/DECLARACAO_IA.pdf).
+- [Registro complementar de uso de IA](docs/USO_IA.txt).
+- [Matriz de contribuição](docs/MATRIZ_CONTRIBUICAO.md).
